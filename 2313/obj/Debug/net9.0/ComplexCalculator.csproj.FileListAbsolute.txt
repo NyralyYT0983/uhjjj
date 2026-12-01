@@ -1,0 +1,14 @@
+C:\Users\517-1\Desktop\2313\bin\Debug\net9.0\ComplexCalculator.exe
+C:\Users\517-1\Desktop\2313\bin\Debug\net9.0\ComplexCalculator.deps.json
+C:\Users\517-1\Desktop\2313\bin\Debug\net9.0\ComplexCalculator.runtimeconfig.json
+C:\Users\517-1\Desktop\2313\bin\Debug\net9.0\ComplexCalculator.dll
+C:\Users\517-1\Desktop\2313\bin\Debug\net9.0\ComplexCalculator.pdb
+C:\Users\517-1\Desktop\2313\obj\Debug\net9.0\ComplexCalculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\517-1\Desktop\2313\obj\Debug\net9.0\ComplexCalculator.AssemblyInfoInputs.cache
+C:\Users\517-1\Desktop\2313\obj\Debug\net9.0\ComplexCalculator.AssemblyInfo.cs
+C:\Users\517-1\Desktop\2313\obj\Debug\net9.0\ComplexCalculator.csproj.CoreCompileInputs.cache
+C:\Users\517-1\Desktop\2313\obj\Debug\net9.0\ComplexCalculator.dll
+C:\Users\517-1\Desktop\2313\obj\Debug\net9.0\refint\ComplexCalculator.dll
+C:\Users\517-1\Desktop\2313\obj\Debug\net9.0\ComplexCalculator.pdb
+C:\Users\517-1\Desktop\2313\obj\Debug\net9.0\ComplexCalculator.genruntimeconfig.cache
+C:\Users\517-1\Desktop\2313\obj\Debug\net9.0\ref\ComplexCalculator.dll
